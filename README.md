@@ -15,3 +15,17 @@
 ## Introduction
 
 Merry Christmas 2026!
+
+## Assets
+
+- Awaii Studio, [Anime X-mas Girl](https://assetstore.unity.com/packages/3d/characters/humanoids/anime-x-mas-girl-185812), 2021.03.29.
+
+## Information
+
+| Project Version | BGM | Map Design | Video |
+| :-: | :-: | :-: | :-: | 
+| [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | - | - | - |
+
+## Notes
+
+☆ **Some images or assets were created using AI.**
