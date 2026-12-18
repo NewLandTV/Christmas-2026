@@ -12,24 +12,56 @@
     </a>
 </div>
 
-## Introduction
+## 1. Plan
+
+| Title | Theme | Description | Keywords |
+| :-: | :-: | :-: | :-: |
+| Romantic Christmas House | One who reflects on the year, remembers days gone by, tends to their warm **nest**, and finds comfort in their way of life. | It describes a healing moment spent in a space that embodies the romantic, cozy **nest** everyone has dreamed of—a place where you can truly unwind and let your heart melt into a state of deep relaxation. | Romance, House, Space |
+
+## 2. History
+
+### 2-1. 2022
+
+| Title | Description | Keywords | Link |
+| :-: | :-: | :-: | :-: |
+| Merry Christmas 2022 | Showcases console-based graphical effects created in C; reflects experience with various projects developed in C during that period and serves as the starting point for bridging the connection between visuals and programming. | C Language, Console, Video | [Christmas 2022 Video](https://www.youtube.com/watch?v=AcM62F5iunY) |
+
+### 2-2. 2023
+
+| Title | Description | Keywords | Link |
+| :-: | :-: | :-: | :-: |
+| Fairy of Gift | It begins with a fairy—who brings the cold of winter, the warmth of home, and heartfelt gifts—soaring high, much like a brightly shining star. | Gift, Star | [Christmas 2023 Video](https://www.youtube.com/watch?v=BTjrs0BpYpY) |
+
+### 2-3. 2024
+
+| Title | Description | Keywords | Link |
+| :-: | :-: | :-: | :-: |
+| Christmas Town | On a day when the stars are hidden from view—a day that serves as both a reminder of the longing for home and a threshold for a new beginning—one might, like an inflating balloon, expand with vast potential; yet, rather than fixing one’s gaze solely upon the heights, one finds space to look elsewhere. | House, Balloon | [Christmas 2024 Video](https://www.youtube.com/watch?v=Bqq8wEotJwg) |
+
+### 2-4. 2025
+
+| Title | Description | Keywords | Link |
+| :-: | :-: | :-: | :-: |
+| Snowflake Train | On a snowy Christmas morning, a reflection and critique of life is presented, comparing it to a philosophy of life, about why we must find leisurely time in a fast-moving life filled with pure dreams and hopes. | Train, Time | [Christmas 2025 Video](https://www.youtube.com/watch?v=ZytcfHjQ23w) |
+
+## 3. Introduction
 
 Merry Christmas 2026!
 
-## Assets
+## 4. Assets
 
 - Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04
 
-## Information
+## 5. Information
 
 | Project Version | BGM | Art | Video |
 | :-: | :-: | :-: | :-: | 
 | [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | - | - | - |
 
-### Romantic House
+### 5-1. Romantic House
 
 The room where we can rest is so cozy that everyone gets warm.
 
-## Notes
+## 6. Notes
 
 ☆ **Some images or assets were created using AI.**
