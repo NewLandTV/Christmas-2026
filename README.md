@@ -18,13 +18,17 @@ Merry Christmas 2026!
 
 ## Assets
 
-- Awaii Studio, [Anime X-mas Girl](https://assetstore.unity.com/packages/3d/characters/humanoids/anime-x-mas-girl-185812), 2021.03.29.
+- Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04
 
 ## Information
 
-| Project Version | BGM | Map Design | Video |
+| Project Version | BGM | Art | Video |
 | :-: | :-: | :-: | :-: | 
 | [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | - | - | - |
+
+### Romantic House
+
+The room where we can rest is so cozy that everyone gets warm.
 
 ## Notes
 
