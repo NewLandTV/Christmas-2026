@@ -58,7 +58,7 @@ Merry Christmas 2026!
 
 | Project Version | BGM | Art | Video |
 | :-: | :-: | :-: | :-: | 
-| [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 MyuPie - A Sweet, Romantic | - | - |
+| [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [MyuPie - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | - | - |
 
 ### 5-1. Romantic House
 

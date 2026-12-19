@@ -58,7 +58,7 @@
 
 | 프로젝트 버전 | 배경음 | 아트 | 영상 |
 | :-: | :-: | :-: | :-: | 
-| [유니티 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 뮤파이 - A Sweet, Romantic | - | - |
+| [유니티 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [뮤파이 - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | - | - |
 
 ### 5-1. 낭만 하우스
 
