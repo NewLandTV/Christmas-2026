@@ -1,5 +1,7 @@
 # Christmas 2026 Project
 
+[한국어](README-KR.md)
+
 <div>
     <a href="https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw" target="_blank">
         <img alt="JkhTV YouTube" src="https://img.shields.io/badge/YouTube-ff0000.svg?&style=flat-square&logo=YouTube&logoColor=white"/>
