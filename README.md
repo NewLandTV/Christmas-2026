@@ -54,6 +54,7 @@ Merry Christmas 2026!
 
 - Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04.
 - Biostart, [Free Wood Door Pack](https://assetstore.unity.com/packages/3d/props/interior/free-wood-door-pack-280509), 2024.04.22.
+- Unity Technologies, [First Person + Third Person | Character Controllers](https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526), 2026.10.27.
 
 ## 5. Information
 
