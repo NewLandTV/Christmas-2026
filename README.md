@@ -60,6 +60,7 @@ Merry Christmas 2026!
 - Grim Edge Studio, [Medieval House Props Vol_02](https://assetstore.unity.com/packages/3d/props/furniture/medieval-house-props-vol-02-315957), 2025.07.08.
 - RORU Game Studio, [PBR Dining Table And Chair](https://assetstore.unity.com/packages/3d/props/furniture/pbr-dining-table-and-chair-99042), 2017.09.21.
 - Lukas Bobor, [Medieval props](https://assetstore.unity.com/packages/3d/props/medieval-props-41540), 2021.02.22.
+- Awessets, [4K Tiled Ground Textures (part 1)](https://assetstore.unity.com/packages/2d/textures-materials/4k-tiled-ground-textures-part-1-269480), 2024.05.02.
 
 ## 5. Information
 
