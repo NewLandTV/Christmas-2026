@@ -55,6 +55,8 @@ Merry Christmas 2026!
 - Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04.
 - Biostart, [Free Wood Door Pack](https://assetstore.unity.com/packages/3d/props/interior/free-wood-door-pack-280509), 2024.04.22.
 - Unity Technologies, [First Person + Third Person | Character Controllers](https://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526), 2026.10.27.
+- Ehsan vaezi, [Wood (Wall) Texture & Material Vol. 13](https://assetstore.unity.com/packages/2d/textures-materials/wood/wood-wall-texture-material-vol-13-410690), 2026.09.25.
+  - Adobe Substance 3D, [Substance 3D for Unity](https://assetstore.unity.com/packages/tools/utilities/substance-3d-for-unity-213208), 2024.09.18.
 
 ## 5. Information
 
