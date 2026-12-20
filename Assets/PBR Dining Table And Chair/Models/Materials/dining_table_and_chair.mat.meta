@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 41c14a803ac6f2147a4291f055dfb778
+timeCreated: 1503958659
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 99042
+  packageName: PBR Dining Table And Chair
+  packageVersion: 1.0
+  assetPath: Assets/PBR Dining Table And Chair/Models/Materials/dining_table_and_chair.mat
+  uploadId: 198379
