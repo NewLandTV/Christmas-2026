@@ -59,6 +59,7 @@ Merry Christmas 2026!
   - Adobe Substance 3D, [Substance 3D for Unity](https://assetstore.unity.com/packages/tools/utilities/substance-3d-for-unity-213208), 2024.09.18.
 - Grim Edge Studio, [Medieval House Props Vol_02](https://assetstore.unity.com/packages/3d/props/furniture/medieval-house-props-vol-02-315957), 2025.07.08.
 - RORU Game Studio, [PBR Dining Table And Chair](https://assetstore.unity.com/packages/3d/props/furniture/pbr-dining-table-and-chair-99042), 2017.09.21.
+- Lukas Bobor, [Medieval props](https://assetstore.unity.com/packages/3d/props/medieval-props-41540), 2021.02.22.
 
 ## 5. Information
 
