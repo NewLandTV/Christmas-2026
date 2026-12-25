@@ -50,6 +50,8 @@
 
 메리 크리스마스 2026!
 
+[![크리스마스 2026 영상](https://img.youtube.com/vi/HRjoPpLHQmU/0.jpg)](https://www.youtube.com/watch?v=HRjoPpLHQmU)
+
 ## 4. 에셋
 
 - Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04.
@@ -67,7 +69,7 @@
 
 | 프로젝트 버전 | 배경음 | 아트 | 영상 |
 | :-: | :-: | :-: | :-: | 
-| [유니티 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [뮤파이 - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | - | - |
+| [유니티 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [뮤파이 - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | [뱌뷰](https://www.youtube.com/@nbyabyu) | [장경혁tv](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw/) |
 
 ### 5-1. 낭만 하우스
 

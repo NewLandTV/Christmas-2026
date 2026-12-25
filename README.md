@@ -50,6 +50,8 @@
 
 Merry Christmas 2026!
 
+[![Christmas 2026 Video](https://img.youtube.com/vi/HRjoPpLHQmU/0.jpg)](https://www.youtube.com/watch?v=HRjoPpLHQmU)
+
 ## 4. Assets
 
 - Avionx, [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633), 2022.01.04.
@@ -67,7 +69,7 @@ Merry Christmas 2026!
 
 | Project Version | BGM | Art | Video |
 | :-: | :-: | :-: | :-: | 
-| [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [MyuPie - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | - | - |
+| [Unity 6000.3.11f1](https://unity.com/kr/releases/editor/whats-new/6000.3.11f1) | 🎵 [MyuPie - A Sweet, Romantic](https://www.youtube.com/watch?v=sLTPsym78UU) | [ByaByu](https://www.youtube.com/@nbyabyu) | [JkhTV](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw/) |
 
 ### 5-1. Romantic House
 
